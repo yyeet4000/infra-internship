@@ -1,0 +1,35 @@
+# secrets
+secrets/*/**
+!**/.gitkeep
+
+# aws/local credentials
+.aws/
+*.pem
+*.key
+*.crt
+*.csv
+
+# local docker overrides
+compose.override.yaml
+compose.local.yaml
+compose.dev.yaml
+
+# editor/system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs/temp
+*.log
+*.tmp
+*.temp
+
+# database dumps/backups
+postgres_data/
+backups/
+*.sql.gz
+*.dump
+
+# archives
+**/*.zip
